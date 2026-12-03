@@ -12,7 +12,7 @@ public class LoginPage {
     //private By EmailFieldDataTest = By.cssSelector("[data-testid='submit-button']");
     private final By passwordField= By.id ("password");
     private final By Login= By.id("login-button");
-    private By errorMessage =
+    private final By errorMessage =
             By.cssSelector("[data-test='error']");
 
     public LoginPage(WebDriver driver) {

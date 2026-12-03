@@ -5,8 +5,6 @@ import pages.CartPage;
 import pages.LoginPage;
 import pages.ProductsPage;
 
-import java.time.Duration;
-
 public class AddToCartTest extends BaseTest{
 
 
